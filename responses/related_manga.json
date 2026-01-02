@@ -1,0 +1,191 @@
+{
+    "data": [
+        {
+            "order": 0,
+            "related_type": {
+                "id": 4,
+                "label": "Продолжение"
+            },
+            "media": {
+                "id": 55901,
+                "name": "Chainsaw Man 2",
+                "rus_name": "Человек-бензопила 2",
+                "eng_name": "Chainsaw Man 2",
+                "model": "manga",
+                "slug": "chainsaw-man-2",
+                "slug_url": "55901--chainsaw-man-2",
+                "cover": {
+                    "filename": "b867ef57-5a54-4494-a2d1-adf57c56c5e9",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/chainsaw-man-2/cover/b867ef57-5a54-4494-a2d1-adf57c56c5e9_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/chainsaw-man-2/cover/b867ef57-5a54-4494-a2d1-adf57c56c5e9.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/chainsaw-man-2/cover/b867ef57-5a54-4494-a2d1-adf57c56c5e9.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": ""
+            }
+        },
+        {
+            "order": 1,
+            "related_type": {
+                "id": 1,
+                "label": "Адаптация"
+            },
+            "media": {
+                "id": 17984,
+                "name": "Chainsaw Man",
+                "rus_name": "Человек-бензопила",
+                "eng_name": "Chainsaw Man",
+                "model": "anime",
+                "slug": "chainsaw-man-anime",
+                "slug_url": "17984--chainsaw-man-anime",
+                "cover": {
+                    "filename": "4d3b2a31-0819-427b-bb4b-1669b7992b94",
+                    "thumbnail": "https://cover.imglib.info/uploads/anime/17984/cover/4d3b2a31-0819-427b-bb4b-1669b7992b94_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/anime/17984/cover/4d3b2a31-0819-427b-bb4b-1669b7992b94.jpg",
+                    "md": "https://cover.imglib.info/uploads/anime/17984/cover/4d3b2a31-0819-427b-bb4b-1669b7992b94.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 5,
+                "type": {
+                    "id": 16,
+                    "label": "TV Сериал"
+                },
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "",
+                "shiki_rate": null
+            }
+        },
+        {
+            "order": 2,
+            "related_type": {
+                "id": 8,
+                "label": "Цветная версия"
+            },
+            "media": {
+                "id": 54714,
+                "name": "Chainsaw Man - Digital Colored Comics",
+                "rus_name": "Человек-бензопила (Официальная цветная версия)",
+                "eng_name": "Chainsaw Man - Color",
+                "model": "manga",
+                "slug": "chaisawman-full-color",
+                "slug_url": "54714--chaisawman-full-color",
+                "cover": {
+                    "filename": "50ae7f43-9006-4172-a36d-6a9e476cef86",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/chaisawman-full-color/cover/50ae7f43-9006-4172-a36d-6a9e476cef86_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/chaisawman-full-color/cover/50ae7f43-9006-4172-a36d-6a9e476cef86.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/chaisawman-full-color/cover/50ae7f43-9006-4172-a36d-6a9e476cef86.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "content_marking": [],
+                "status": {
+                    "id": 4,
+                    "label": "Приостановлен"
+                },
+                "releaseDateString": ""
+            }
+        },
+        {
+            "order": 3,
+            "related_type": {
+                "id": 6,
+                "label": "Спин-офф"
+            },
+            "media": {
+                "id": 94226,
+                "name": "Chainsaw Man: Buddy Stories (Novel)",
+                "rus_name": "Человек-бензопила: Истории о напарниках (Новелла)",
+                "eng_name": "Chainsaw Man: Buddy Stories",
+                "model": "manga",
+                "slug": "chainsaw-man-buddy-stories",
+                "slug_url": "94226--chainsaw-man-buddy-stories",
+                "cover": {
+                    "filename": "8lweGNmWnlXr",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/chainsaw-man-buddy-stories/cover/8lweGNmWnlXr_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/chainsaw-man-buddy-stories/cover/8lweGNmWnlXr_250x350.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/chainsaw-man-buddy-stories/cover/8lweGNmWnlXr_250x350.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 3,
+                "type": {
+                    "id": 10,
+                    "label": "Япония"
+                },
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": ""
+            }
+        },
+        {
+            "order": 4,
+            "related_type": {
+                "id": 1,
+                "label": "Адаптация"
+            },
+            "media": {
+                "id": 23126,
+                "name": "Chainsaw Man Movie: Reze-hen",
+                "rus_name": "Человек-бензопила: Резе",
+                "eng_name": "Chainsaw Man – The Movie: Reze Arc",
+                "model": "anime",
+                "slug": "chainsaw-man-movie-reze-hen-anime",
+                "slug_url": "23126--chainsaw-man-movie-reze-hen-anime",
+                "cover": {
+                    "filename": "f92030b8-3bf1-4b48-8b19-7a44334c0300",
+                    "thumbnail": "https://cover.imglib.info/uploads/anime/23126/cover/f92030b8-3bf1-4b48-8b19-7a44334c0300_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/anime/23126/cover/f92030b8-3bf1-4b48-8b19-7a44334c0300.jpg",
+                    "md": "https://cover.imglib.info/uploads/anime/23126/cover/f92030b8-3bf1-4b48-8b19-7a44334c0300.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 5,
+                "type": {
+                    "id": 17,
+                    "label": "Фильм"
+                },
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "",
+                "shiki_rate": null
+            }
+        }
+    ]
+}

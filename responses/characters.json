@@ -1,0 +1,112 @@
+{
+    "data": [
+        {
+            "id": 93609,
+            "slug": "power",
+            "slug_url": "93609--power",
+            "model": "character",
+            "cover": {
+                "filename": "2636cd88-9e93-486f-8e4b-9ed31c7de6ed",
+                "thumbnail": "https://cover.imglib.info/uploads/characters/93609/cover/2636cd88-9e93-486f-8e4b-9ed31c7de6ed_thumb.jpg",
+                "default": "https://cover.imglib.info/uploads/characters/93609/cover/2636cd88-9e93-486f-8e4b-9ed31c7de6ed.jpg",
+                "md": "https://cover.imglib.info/uploads/characters/93609/cover/2636cd88-9e93-486f-8e4b-9ed31c7de6ed.jpg"
+            },
+            "name": "Power",
+            "rus_name": "Пауэр",
+            "subscription": {
+                "is_subscribed": false,
+                "source_type": "character",
+                "source_id": 93609,
+                "relation": null
+            },
+            "details": {
+                "order": 0,
+                "position": {
+                    "id": "Main",
+                    "label": "Главный"
+                }
+            }
+        },
+        {
+            "id": 93610,
+            "slug": "makima",
+            "slug_url": "93610--makima",
+            "model": "character",
+            "cover": {
+                "filename": "9783e206-9eb6-433a-96f2-177013a9d62c",
+                "thumbnail": "https://cover.imglib.info/uploads/characters/93610/cover/9783e206-9eb6-433a-96f2-177013a9d62c_thumb.jpg",
+                "default": "https://cover.imglib.info/uploads/characters/93610/cover/9783e206-9eb6-433a-96f2-177013a9d62c.jpg",
+                "md": "https://cover.imglib.info/uploads/characters/93610/cover/9783e206-9eb6-433a-96f2-177013a9d62c.jpg"
+            },
+            "name": "Makima",
+            "rus_name": "Макима",
+            "subscription": {
+                "is_subscribed": false,
+                "source_type": "character",
+                "source_id": 93610,
+                "relation": null
+            },
+            "details": {
+                "order": 1,
+                "position": {
+                    "id": "Main",
+                    "label": "Главный"
+                }
+            }
+        },
+        {
+            "id": 93611,
+            "slug": "aki-hayakawa",
+            "slug_url": "93611--aki-hayakawa",
+            "model": "character",
+            "cover": {
+                "filename": "00e4511f-97d7-4f57-9831-4f0bd181027b",
+                "thumbnail": "https://cover.imglib.info/uploads/characters/93611/cover/00e4511f-97d7-4f57-9831-4f0bd181027b_thumb.jpg",
+                "default": "https://cover.imglib.info/uploads/characters/93611/cover/00e4511f-97d7-4f57-9831-4f0bd181027b.jpg",
+                "md": "https://cover.imglib.info/uploads/characters/93611/cover/00e4511f-97d7-4f57-9831-4f0bd181027b.jpg"
+            },
+            "name": "Aki Hayakawa",
+            "rus_name": "Аки Хаякава",
+            "subscription": {
+                "is_subscribed": false,
+                "source_type": "character",
+                "source_id": 93611,
+                "relation": null
+            },
+            "details": {
+                "order": 2,
+                "position": {
+                    "id": "Main",
+                    "label": "Главный"
+                }
+            }
+        },
+        {
+            "id": 93612,
+            "slug": "denji",
+            "slug_url": "93612--denji",
+            "model": "character",
+            "cover": {
+                "filename": "012588a9-085b-452c-b8c6-65973878cd51",
+                "thumbnail": "https://cover.imglib.info/uploads/characters/93612/cover/012588a9-085b-452c-b8c6-65973878cd51_thumb.jpg",
+                "default": "https://cover.imglib.info/uploads/characters/93612/cover/012588a9-085b-452c-b8c6-65973878cd51.jpg",
+                "md": "https://cover.imglib.info/uploads/characters/93612/cover/012588a9-085b-452c-b8c6-65973878cd51.jpg"
+            },
+            "name": "Denji",
+            "rus_name": "Дэндзи",
+            "subscription": {
+                "is_subscribed": false,
+                "source_type": "character",
+                "source_id": 93612,
+                "relation": null
+            },
+            "details": {
+                "order": 3,
+                "position": {
+                    "id": "Main",
+                    "label": "Главный"
+                }
+            }
+        }
+    ]
+}

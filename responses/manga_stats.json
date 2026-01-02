@@ -1,0 +1,148 @@
+{
+    "data": {
+        "bookmarks": {
+            "count": 1008377,
+            "stats": [
+                {
+                    "percent": 27.8,
+                    "value": 279906,
+                    "label": "Читаю",
+                    "meta": {
+                        "id": 1,
+                        "color": "#ff9b40"
+                    }
+                },
+                {
+                    "percent": 17.6,
+                    "value": 177404,
+                    "label": "В планах",
+                    "meta": {
+                        "id": 2,
+                        "color": "#2196f3"
+                    }
+                },
+                {
+                    "percent": 2,
+                    "value": 19869,
+                    "label": "Брошено",
+                    "meta": {
+                        "id": 3,
+                        "color": "#f3382a"
+                    }
+                },
+                {
+                    "percent": 34.7,
+                    "value": 349583,
+                    "label": "Прочитано",
+                    "meta": {
+                        "id": 4,
+                        "color": "#3cce7b"
+                    }
+                },
+                {
+                    "percent": 15.7,
+                    "value": 157964,
+                    "label": "Любимые",
+                    "meta": {
+                        "id": 5,
+                        "color": "#ff6666"
+                    }
+                },
+                {
+                    "label": "Другое",
+                    "value": 23649,
+                    "percent": 2.3,
+                    "meta": {
+                        "id": "other",
+                        "color": "#000"
+                    }
+                }
+            ]
+        },
+        "rating": {
+            "count": 89175,
+            "stats": [
+                {
+                    "label": 10,
+                    "value": 69389,
+                    "percent": 77.8,
+                    "meta": {
+                        "id": 10
+                    }
+                },
+                {
+                    "label": 9,
+                    "value": 5503,
+                    "percent": 6.2,
+                    "meta": {
+                        "id": 9
+                    }
+                },
+                {
+                    "label": 8,
+                    "value": 8677,
+                    "percent": 9.7,
+                    "meta": {
+                        "id": 8
+                    }
+                },
+                {
+                    "label": 7,
+                    "value": 1884,
+                    "percent": 2.1,
+                    "meta": {
+                        "id": 7
+                    }
+                },
+                {
+                    "label": 6,
+                    "value": 1818,
+                    "percent": 2,
+                    "meta": {
+                        "id": 6
+                    }
+                },
+                {
+                    "label": 5,
+                    "value": 325,
+                    "percent": 0.4,
+                    "meta": {
+                        "id": 5
+                    }
+                },
+                {
+                    "label": 4,
+                    "value": 483,
+                    "percent": 0.5,
+                    "meta": {
+                        "id": 4
+                    }
+                },
+                {
+                    "label": 3,
+                    "value": 135,
+                    "percent": 0.2,
+                    "meta": {
+                        "id": 3
+                    }
+                },
+                {
+                    "label": 2,
+                    "value": 79,
+                    "percent": 0.1,
+                    "meta": {
+                        "id": 2
+                    }
+                },
+                {
+                    "label": 1,
+                    "value": 882,
+                    "percent": 1,
+                    "meta": {
+                        "id": 1
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "data": {
+        "imageServers": [
+            {
+                "id": "main",
+                "label": "Первый",
+                "url": "https://img2.imglib.info",
+                "site_ids": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            {
+                "id": "secondary",
+                "label": "Второй",
+                "url": "https://img2.imglib.info",
+                "site_ids": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            {
+                "id": "compress",
+                "label": "Сжатия",
+                "url": "https://img3.mixlib.me",
+                "site_ids": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            {
+                "id": "download",
+                "label": "Скачивание",
+                "url": "https://img3.mixlib.me",
+                "site_ids": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            {
+                "id": "crop",
+                "label": "Crop pages",
+                "url": "https://crops.mangalib.me",
+                "site_ids": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            {
+                "id": "main",
+                "label": "Первый",
+                "url": "https://img2h.hentaicdn.org",
+                "site_ids": [
+                    4
+                ]
+            },
+            {
+                "id": "secondary",
+                "label": "Второй",
+                "url": "https://img2h.hentaicdn.org",
+                "site_ids": [
+                    4
+                ]
+            },
+            {
+                "id": "compress",
+                "label": "Сжатия",
+                "url": "https://img3h.hentaicdn.org",
+                "site_ids": [
+                    4
+                ]
+            },
+            {
+                "id": "crop",
+                "label": "Crop pages",
+                "url": "https://crops.hentailib.me",
+                "site_ids": [
+                    4
+                ]
+            }
+        ]
+    }
+}

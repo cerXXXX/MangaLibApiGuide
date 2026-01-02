@@ -1,0 +1,828 @@
+{
+    "data": {
+        "popular": [],
+        "collections": [],
+        "reviews": [
+            {
+                "id": 41662,
+                "model": "review",
+                "title": "«Кᴏᴩᴏᴧь ʙᴄᴇᴦдᴀ дʙижᴇᴛᴄя ᴛᴏᴧьᴋᴏ ʙᴨᴇᴩёд»",
+                "content": {
+                    "type": "doc",
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Совершенно приятно: в кои-то веки прочитать «классическое» фэнтези, где лучшим образом раскрываются достоинства этого жанра и просто рассказывается интересная история. Признаться честно, изначально мои ожидания были неве..."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "views": 4,
+                "comments_count": 0,
+                "rating": [
+                    {
+                        "label": "Итоговая оценка",
+                        "value": 9
+                    },
+                    {
+                        "label": "Сюжет",
+                        "value": 9
+                    },
+                    {
+                        "label": "Рисовка",
+                        "value": 9
+                    },
+                    {
+                        "label": "Сеттинг / Проработка мира",
+                        "value": 10
+                    },
+                    {
+                        "label": "Главные герои",
+                        "value": 9
+                    },
+                    {
+                        "label": "Персонажи",
+                        "value": 9
+                    }
+                ],
+                "status": {
+                    "id": "published",
+                    "label": "Опубликован"
+                },
+                "type": {
+                    "id": "full",
+                    "label": "Рецензия"
+                },
+                "evaluation": {
+                    "id": "positive",
+                    "label": "Положительный"
+                },
+                "votes": {
+                    "up": 0,
+                    "down": 0,
+                    "user": null
+                },
+                "metadata": {
+                    "settings": {
+                        "disable_comments": false
+                    }
+                },
+                "related": {
+                    "id": 75292,
+                    "name": "Clevatess: Majuu no Ou to Akago to Shikabane no Yuusha",
+                    "rus_name": "Клеватесс: Король демонических зверей, младенец и герой-нежить",
+                    "eng_name": "Clevatess: The King of Devil Beasts, the Baby, and the Brave of the Undead",
+                    "model": "manga",
+                    "slug": "clevatess-the-king-of-devil-beasts-the-baby-and-the-brave-of-undead",
+                    "slug_url": "75292--clevatess-the-king-of-devil-beasts-the-baby-and-the-brave-of-undead",
+                    "cover": {
+                        "filename": "42bffbac-c107-462e-85fd-77f4e9ad6d78",
+                        "thumbnail": "https://cover.imglib.info/uploads/cover/clevatess-the-king-of-devil-beasts-the-baby-and-the-brave-of-undead/cover/42bffbac-c107-462e-85fd-77f4e9ad6d78_thumb.jpg",
+                        "default": "https://cover.imglib.info/uploads/cover/clevatess-the-king-of-devil-beasts-the-baby-and-the-brave-of-undead/cover/42bffbac-c107-462e-85fd-77f4e9ad6d78.jpg",
+                        "md": "https://cover.imglib.info/uploads/cover/clevatess-the-king-of-devil-beasts-the-baby-and-the-brave-of-undead/cover/42bffbac-c107-462e-85fd-77f4e9ad6d78.jpg"
+                    },
+                    "background": {
+                        "filename": "3839a8d3-0262-46e7-b9a7-e7abf0fe16b8",
+                        "url": "https://cover.imglib.info/uploads/cover/clevatess-the-king-of-devil-beasts-the-baby-and-the-brave-of-undead/background/3839a8d3-0262-46e7-b9a7-e7abf0fe16b8.jpg"
+                    },
+                    "ageRestriction": {
+                        "id": 3,
+                        "label": "16+"
+                    },
+                    "site": 1,
+                    "type": {
+                        "id": 1,
+                        "label": "Манга"
+                    },
+                    "rating": {
+                        "average": "0",
+                        "averageFormated": "0",
+                        "votes": 0,
+                        "votesFormated": "0",
+                        "user": 0
+                    },
+                    "content_marking": [],
+                    "metadata": {
+                        "close_comments": 0,
+                        "comments_disabled": {
+                            "media": false,
+                            "content": false
+                        }
+                    },
+                    "status": {
+                        "id": 1,
+                        "label": "Онгоинг"
+                    },
+                    "releaseDateString": ""
+                },
+                "site_id": 1,
+                "created_at": "2026-01-02T12:52:06.000000Z",
+                "updated_at": "2026-01-02T12:54:53.000000Z"
+            },
+            {
+                "id": 41661,
+                "model": "review",
+                "title": "Аниме «Путешествие Кино: Прекрасный мир» одно из лучших произведений которые я смотрел.",
+                "content": {
+                    "type": "doc",
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "однако у него есть 2 очень жирных минуса \n\nАниме крайне не популярное, и из-за этого продолжение будет выходить раз в 15-20 лет «если оно вообще выйдет».\n\nЕдинственное что из аниме связано с ним это 1 аниме и пару фильмо..."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "views": 12,
+                "comments_count": 0,
+                "rating": [
+                    {
+                        "label": "Итоговая оценка",
+                        "value": 9
+                    }
+                ],
+                "status": {
+                    "id": "published",
+                    "label": "Опубликован"
+                },
+                "type": {
+                    "id": "short",
+                    "label": "Отзыв"
+                },
+                "evaluation": {
+                    "id": "positive",
+                    "label": "Положительный"
+                },
+                "votes": {
+                    "up": 1,
+                    "down": 0,
+                    "user": null
+                },
+                "metadata": {
+                    "settings": {
+                        "disable_comments": false
+                    }
+                },
+                "related": {
+                    "id": 12619,
+                    "name": "Kino no Tabi: The Beautiful World - The Animated Series",
+                    "rus_name": "Путешествие Кино: Прекрасный мир",
+                    "eng_name": "Kino's Journey -the Beautiful World- the Animated Series",
+                    "model": "anime",
+                    "slug": "kino-no-tabi-the-beautiful-world-the-animated-series-anime",
+                    "slug_url": "12619--kino-no-tabi-the-beautiful-world-the-animated-series-anime",
+                    "cover": {
+                        "filename": "2251f900-304f-4206-b093-82f48abe472b",
+                        "thumbnail": "https://cover.imglib.info/uploads/anime/12619/cover/2251f900-304f-4206-b093-82f48abe472b_thumb.jpg",
+                        "default": "https://cover.imglib.info/uploads/anime/12619/cover/2251f900-304f-4206-b093-82f48abe472b.jpg",
+                        "md": "https://cover.imglib.info/uploads/anime/12619/cover/2251f900-304f-4206-b093-82f48abe472b.jpg"
+                    },
+                    "background": {
+                        "filename": "396d9fcb-dae1-4426-aa87-f9a0355cb244",
+                        "url": "https://cover.imglib.info/uploads/anime/12619/background/396d9fcb-dae1-4426-aa87-f9a0355cb244.jpg"
+                    },
+                    "ageRestriction": {
+                        "id": 3,
+                        "label": "16+"
+                    },
+                    "site": 5,
+                    "type": {
+                        "id": 16,
+                        "label": "TV Сериал"
+                    },
+                    "rating": {
+                        "average": "0",
+                        "averageFormated": "0",
+                        "votes": 0,
+                        "votesFormated": "0",
+                        "user": 0
+                    },
+                    "content_marking": [],
+                    "metadata": {
+                        "close_comments": 0,
+                        "comments_disabled": {
+                            "media": false,
+                            "content": false
+                        }
+                    },
+                    "status": {
+                        "id": 2,
+                        "label": "Завершён"
+                    },
+                    "releaseDateString": "",
+                    "shiki_rate": null
+                },
+                "site_id": 5,
+                "created_at": "2026-01-02T12:14:59.000000Z",
+                "updated_at": "2026-01-02T12:52:49.000000Z"
+            },
+            {
+                "id": 41660,
+                "model": "review",
+                "title": "Семейный отброс пытается стать бездельником - это у него не получается...",
+                "content": {
+                    "type": "doc",
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "… А смотреть очень смешно и занимательно. \n\nХорошая история. НО! Не воспринимайте ее слишком серьезно - хотя там добавили кровавости и жути, но (по большей части) все герои имеют настолько гипертрофированные черты характ..."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "views": 14,
+                "comments_count": 0,
+                "rating": [
+                    {
+                        "label": "Итоговая оценка",
+                        "value": 7
+                    },
+                    {
+                        "label": "Персонажи",
+                        "value": 8
+                    },
+                    {
+                        "label": "Сюжет",
+                        "value": 7
+                    },
+                    {
+                        "label": "Бои",
+                        "value": 10
+                    },
+                    {
+                        "label": "#вотэтоповорот, ох,не заскучаешь",
+                        "value": 10
+                    },
+                    {
+                        "label": "Йумор",
+                        "value": 5
+                    }
+                ],
+                "status": {
+                    "id": "published",
+                    "label": "Опубликован"
+                },
+                "type": {
+                    "id": "short",
+                    "label": "Отзыв"
+                },
+                "evaluation": {
+                    "id": "positive",
+                    "label": "Положительный"
+                },
+                "votes": {
+                    "up": 0,
+                    "down": 0,
+                    "user": null
+                },
+                "metadata": {
+                    "settings": {
+                        "disable_comments": false
+                    }
+                },
+                "related": {
+                    "id": 17971,
+                    "name": "baegjagga ui mangnani ga doeeossda",
+                    "rus_name": "Я стал отбросом графской семьи",
+                    "eng_name": "Trash of the Count's Family",
+                    "model": "manga",
+                    "slug": "trash-of-the-counts-family-novel",
+                    "slug_url": "17971--trash-of-the-counts-family-novel",
+                    "cover": {
+                        "filename": "19734e3b-ddd0-42ac-af34-2f26c98c97a7",
+                        "thumbnail": "https://cover.imglib.info/uploads/cover/trash-of-the-counts-family-novel/cover/19734e3b-ddd0-42ac-af34-2f26c98c97a7_thumb.jpg",
+                        "default": "https://cover.imglib.info/uploads/cover/trash-of-the-counts-family-novel/cover/19734e3b-ddd0-42ac-af34-2f26c98c97a7.jpg",
+                        "md": "https://cover.imglib.info/uploads/cover/trash-of-the-counts-family-novel/cover/19734e3b-ddd0-42ac-af34-2f26c98c97a7.jpg"
+                    },
+                    "background": {
+                        "filename": "V0LLxt9H38lJ",
+                        "url": "https://cover.imglib.info/uploads/cover/trash-of-the-counts-family-novel/background/V0LLxt9H38lJ"
+                    },
+                    "ageRestriction": {
+                        "id": 3,
+                        "label": "16+"
+                    },
+                    "site": 3,
+                    "type": {
+                        "id": 11,
+                        "label": "Корея"
+                    },
+                    "rating": {
+                        "average": "0",
+                        "averageFormated": "0",
+                        "votes": 0,
+                        "votesFormated": "0",
+                        "user": 0
+                    },
+                    "content_marking": [],
+                    "metadata": {
+                        "close_comments": 0,
+                        "comments_disabled": {
+                            "media": false,
+                            "content": false
+                        }
+                    },
+                    "status": {
+                        "id": 2,
+                        "label": "Завершён"
+                    },
+                    "releaseDateString": ""
+                },
+                "site_id": 3,
+                "created_at": "2026-01-02T11:31:49.000000Z",
+                "updated_at": "2026-01-02T12:49:03.000000Z"
+            },
+            {
+                "id": 41659,
+                "model": "review",
+                "title": "Кому как",
+                "content": {
+                    "type": "doc",
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "content": [
+                                {
+                                    "type": "text",
+                                    "text": "Какой-то полу гаремник где вокруг гг все постоянно трутся и как только сближаются начинают ныть по поводу и без, задача гг какой-то аля драгонболл который для меня не имеет никакого смысла, богине нужно вернуть куски сер..."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "views": 85,
+                "comments_count": 0,
+                "rating": [
+                    {
+                        "label": "Итоговая оценка",
+                        "value": 5
+                    }
+                ],
+                "status": {
+                    "id": "published",
+                    "label": "Опубликован"
+                },
+                "type": {
+                    "id": "short",
+                    "label": "Отзыв"
+                },
+                "evaluation": {
+                    "id": "neutral",
+                    "label": "Нейтральный"
+                },
+                "votes": {
+                    "up": 0,
+                    "down": 0,
+                    "user": null
+                },
+                "metadata": {
+                    "settings": {
+                        "disable_comments": false
+                    }
+                },
+                "related": {
+                    "id": 64095,
+                    "name": "geunyang ag-yeog-eulo salgessseubnida",
+                    "rus_name": "Я просто буду жить как злодейка",
+                    "eng_name": "I’ll Just Live As A Villain",
+                    "model": "manga",
+                    "slug": "geunyang-ag-yeog-eulo-salgessseubnida",
+                    "slug_url": "64095--geunyang-ag-yeog-eulo-salgessseubnida",
+                    "cover": {
+                        "filename": "bdb83083-d9e9-44d2-a3b0-c08db0f9e5e9",
+                        "thumbnail": "https://cover.imglib.info/uploads/cover/geunyang-ag-yeog-eulo-salgessseubnida/cover/bdb83083-d9e9-44d2-a3b0-c08db0f9e5e9_thumb.jpg",
+                        "default": "https://cover.imglib.info/uploads/cover/geunyang-ag-yeog-eulo-salgessseubnida/cover/bdb83083-d9e9-44d2-a3b0-c08db0f9e5e9.jpg",
+                        "md": "https://cover.imglib.info/uploads/cover/geunyang-ag-yeog-eulo-salgessseubnida/cover/bdb83083-d9e9-44d2-a3b0-c08db0f9e5e9.jpg"
+                    },
+                    "background": {
+                        "filename": null,
+                        "url": "/static/images/placeholders/background.jpeg"
+                    },
+                    "ageRestriction": {
+                        "id": 3,
+                        "label": "16+"
+                    },
+                    "site": 1,
+                    "type": {
+                        "id": 5,
+                        "label": "Манхва"
+                    },
+                    "rating": {
+                        "average": "0",
+                        "averageFormated": "0",
+                        "votes": 0,
+                        "votesFormated": "0",
+                        "user": 0
+                    },
+                    "content_marking": [],
+                    "metadata": {
+                        "close_comments": 0,
+                        "comments_disabled": {
+                            "media": false,
+                            "content": false
+                        }
+                    },
+                    "status": {
+                        "id": 4,
+                        "label": "Приостановлен"
+                    },
+                    "releaseDateString": ""
+                },
+                "site_id": 1,
+                "created_at": "2026-01-02T11:28:22.000000Z",
+                "updated_at": "2026-01-02T12:53:19.000000Z"
+            }
+        ],
+        "newest": [],
+        "latest_updates": [],
+        "currently_views": {
+            "time_filter": "day",
+            "items": []
+        },
+        "weekly_top_users": [
+            {
+                "id": 3819904,
+                "username": "Sent1nel/",
+                "avatar": {
+                    "filename": null,
+                    "url": "https://cover.imglib.info/static/images/placeholders/user_avatar.png"
+                },
+                "last_online_at": null,
+                "points_info": {
+                    "top": null,
+                    "total_points": 2098,
+                    "level": 7,
+                    "max_level_points": 693,
+                    "current_level_points": 19,
+                    "point_percent_progress": 2.7
+                },
+                "premium": {
+                    "enabled": false
+                }
+            },
+            {
+                "id": 9237351,
+                "username": "-Annihilation-",
+                "avatar": {
+                    "filename": "e3e912f9-f9ca-4085-93d4-c115ee13730a.jpg",
+                    "url": "https://cover.imglib.info/uploads/users/9237351/e3e912f9-f9ca-4085-93d4-c115ee13730a.jpg"
+                },
+                "last_online_at": null,
+                "points_info": {
+                    "top": null,
+                    "total_points": 1519,
+                    "level": 6,
+                    "max_level_points": 594,
+                    "current_level_points": 34,
+                    "point_percent_progress": 5.7
+                },
+                "premium": {
+                    "enabled": false
+                }
+            },
+            {
+                "id": 5034,
+                "username": "LSTR-512",
+                "avatar": {
+                    "filename": "BPyLKDJWs1cP.gif",
+                    "url": "https://cover.imglib.info/uploads/users/5034/BPyLKDJWs1cP.gif"
+                },
+                "avatar_frame": {
+                    "orig": "/uploads/avatar_frame/135/9bcc779b-1b71-4af6-a12c-6670f2bafc2f.png",
+                    "lg": "/uploads/avatar_frame/135/9bcc779b-1b71-4af6-a12c-6670f2bafc2f.png",
+                    "md": "/uploads/avatar_frame/135/9bcc779b-1b71-4af6-a12c-6670f2bafc2f.png",
+                    "sm": "/uploads/avatar_frame/135/9bcc779b-1b71-4af6-a12c-6670f2bafc2f.png"
+                },
+                "last_online_at": null,
+                "points_info": {
+                    "top": null,
+                    "total_points": 1211,
+                    "level": 5,
+                    "max_level_points": 495,
+                    "current_level_points": 221,
+                    "point_percent_progress": 44.6
+                },
+                "premium": {
+                    "enabled": true
+                }
+            },
+            {
+                "id": 374333,
+                "username": "faerd",
+                "avatar": {
+                    "filename": "EeFnAmj9jL84.jpg",
+                    "url": "https://cover.imglib.info/uploads/users/374333/EeFnAmj9jL84.jpg"
+                },
+                "last_online_at": null,
+                "points_info": {
+                    "top": null,
+                    "total_points": 1147,
+                    "level": 5,
+                    "max_level_points": 495,
+                    "current_level_points": 157,
+                    "point_percent_progress": 31.7
+                },
+                "premium": {
+                    "enabled": false
+                }
+            },
+            {
+                "id": 375452,
+                "username": "Непобедимый Мечник Чосона",
+                "avatar": {
+                    "filename": "dd0b0686-9ddf-4fcc-8b3b-af383fc8dae2.jpg",
+                    "url": "https://cover.imglib.info/uploads/users/375452/dd0b0686-9ddf-4fcc-8b3b-af383fc8dae2.jpg"
+                },
+                "last_online_at": null,
+                "points_info": {
+                    "top": null,
+                    "total_points": 1006,
+                    "level": 5,
+                    "max_level_points": 495,
+                    "current_level_points": 16,
+                    "point_percent_progress": 3.2
+                },
+                "premium": {
+                    "enabled": false
+                }
+            },
+            {
+                "id": 6512622,
+                "username": "Primal_DND",
+                "avatar": {
+                    "filename": "61v6M9dbd7y2.jpg",
+                    "url": "https://cover.imglib.info/uploads/users/6512622/61v6M9dbd7y2.jpg"
+                },
+                "last_online_at": null,
+                "points_info": {
+                    "top": null,
+                    "total_points": 832,
+                    "level": 4,
+                    "max_level_points": 396,
+                    "current_level_points": 238,
+                    "point_percent_progress": 60.1
+                },
+                "premium": {
+                    "enabled": false
+                }
+            },
+            {
+                "id": 10268238,
+                "username": "lettlnd",
+                "avatar": {
+                    "filename": null,
+                    "url": "https://cover.imglib.info/static/images/placeholders/user_avatar.png"
+                },
+                "last_online_at": null,
+                "points_info": {
+                    "top": null,
+                    "total_points": 831,
+                    "level": 4,
+                    "max_level_points": 396,
+                    "current_level_points": 237,
+                    "point_percent_progress": 59.8
+                },
+                "premium": {
+                    "enabled": false
+                }
+            },
+            {
+                "id": 8086516,
+                "username": "EmeraldGold",
+                "avatar": {
+                    "filename": null,
+                    "url": "https://cover.imglib.info/static/images/placeholders/user_avatar.png"
+                },
+                "last_online_at": null,
+                "points_info": {
+                    "top": null,
+                    "total_points": 824,
+                    "level": 4,
+                    "max_level_points": 396,
+                    "current_level_points": 230,
+                    "point_percent_progress": 58.1
+                },
+                "premium": {
+                    "enabled": false
+                }
+            },
+            {
+                "id": 5596981,
+                "username": "fox1e",
+                "avatar": {
+                    "filename": "f0d153f6-1466-4cdf-8f5e-7788bae44818.jpg",
+                    "url": "https://cover.imglib.info/uploads/users/5596981/f0d153f6-1466-4cdf-8f5e-7788bae44818.jpg"
+                },
+                "last_online_at": null,
+                "points_info": {
+                    "top": null,
+                    "total_points": 803,
+                    "level": 4,
+                    "max_level_points": 396,
+                    "current_level_points": 209,
+                    "point_percent_progress": 52.8
+                },
+                "premium": {
+                    "enabled": false
+                }
+            },
+            {
+                "id": 426374,
+                "username": "avgystinal",
+                "avatar": {
+                    "filename": "dafa63c6-2ce2-4e5f-b25c-c049ee91011d.jpg",
+                    "url": "https://cover.imglib.info/uploads/users/426374/dafa63c6-2ce2-4e5f-b25c-c049ee91011d.jpg"
+                },
+                "last_online_at": null,
+                "points_info": {
+                    "top": null,
+                    "total_points": 642,
+                    "level": 4,
+                    "max_level_points": 396,
+                    "current_level_points": 48,
+                    "point_percent_progress": 12.1
+                },
+                "premium": {
+                    "enabled": false
+                }
+            }
+        ],
+        "news": [
+            {
+                "id": 270,
+                "slug": "s-novym-godom",
+                "slug_url": "270--s-novym-godom",
+                "title": "С Новым годом!",
+                "created_at": "2025-12-31T17:40:01.000000Z",
+                "status": {
+                    "id": 1,
+                    "label": "Опубликовано"
+                },
+                "platform": {
+                    "id": "all",
+                    "label": "Все"
+                },
+                "visible_for": {
+                    "id": "all",
+                    "label": "Для всех"
+                },
+                "type": {
+                    "id": "news",
+                    "label": "Новость"
+                },
+                "version_name": null,
+                "metadata": {
+                    "comments": "enabled",
+                    "contentVersion": 1
+                }
+            }
+        ],
+        "forum": [
+            {
+                "id": 618879,
+                "chatter_category_id": 1,
+                "title": "проблемы с плеером",
+                "user_id": 10235985,
+                "source_id": null,
+                "source_type": null,
+                "sticky": 0,
+                "locked": false,
+                "views": 1,
+                "likes": 0,
+                "answered": 0,
+                "last_reply_at": "2026-01-02 12:55:02",
+                "created_at": "2026-01-02T12:55:02.000000Z",
+                "updated_at": "2026-01-02T12:55:02.000000Z",
+                "deleted_at": null,
+                "yaoi": false,
+                "content": null,
+                "owner": {
+                    "id": 10235985,
+                    "username": "wildhappy",
+                    "avatar": {
+                        "filename": "b13d4db7-3c6f-49bc-a30b-a26c64659f03.jpg",
+                        "url": "https://cover.imglib.info/uploads/users/10235985/b13d4db7-3c6f-49bc-a30b-a26c64659f03.jpg"
+                    }
+                },
+                "category": {
+                    "id": 1,
+                    "name": "Баги и проблемы",
+                    "color": "#f44336",
+                    "icon": "bug"
+                }
+            },
+            {
+                "id": 618878,
+                "chatter_category_id": 4,
+                "title": "Ищу тайпера ( + оплата )",
+                "user_id": 1331191,
+                "source_id": null,
+                "source_type": null,
+                "sticky": 0,
+                "locked": false,
+                "views": 4,
+                "likes": 0,
+                "answered": 0,
+                "last_reply_at": "2026-01-02 12:50:02",
+                "created_at": "2026-01-02T12:50:02.000000Z",
+                "updated_at": "2026-01-02T12:54:33.000000Z",
+                "deleted_at": null,
+                "yaoi": false,
+                "content": null,
+                "owner": {
+                    "id": 1331191,
+                    "username": "Nosok ❤",
+                    "avatar": {
+                        "filename": "MxUKJNaUhIEN.jpg",
+                        "url": "https://cover.imglib.info/uploads/users/1331191/MxUKJNaUhIEN.jpg"
+                    }
+                },
+                "category": {
+                    "id": 4,
+                    "name": "Поиск кадров",
+                    "color": "#6f42c1",
+                    "icon": "user-plus"
+                }
+            },
+            {
+                "id": 618877,
+                "chatter_category_id": 4,
+                "title": "Поиск клинеров на хентай с оплатой",
+                "user_id": 207173,
+                "source_id": 3447,
+                "source_type": "team",
+                "sticky": 0,
+                "locked": false,
+                "views": 17,
+                "likes": 0,
+                "answered": 0,
+                "last_reply_at": "2026-01-02 12:33:58",
+                "created_at": "2026-01-02T12:33:58.000000Z",
+                "updated_at": "2026-01-02T12:54:44.000000Z",
+                "deleted_at": null,
+                "yaoi": false,
+                "content": null,
+                "owner": {
+                    "id": 207173,
+                    "username": "Jake_pes",
+                    "avatar": {
+                        "filename": "3d4f2b16-60fd-4fa6-9ca1-d3673121cadf.jpg",
+                        "url": "https://cover.imglib.info/uploads/users/207173/3d4f2b16-60fd-4fa6-9ca1-d3673121cadf.jpg"
+                    }
+                },
+                "category": {
+                    "id": 4,
+                    "name": "Поиск кадров",
+                    "color": "#6f42c1",
+                    "icon": "user-plus"
+                }
+            },
+            {
+                "id": 618876,
+                "chatter_category_id": 4,
+                "title": "Набор в новую команду (очень нужны клинеры и переводчики)",
+                "user_id": 10943810,
+                "source_id": 66033,
+                "source_type": "team",
+                "sticky": 0,
+                "locked": false,
+                "views": 14,
+                "likes": 0,
+                "answered": 0,
+                "last_reply_at": "2026-01-02 12:24:34",
+                "created_at": "2026-01-02T12:24:34.000000Z",
+                "updated_at": "2026-01-02T12:54:54.000000Z",
+                "deleted_at": null,
+                "yaoi": false,
+                "content": null,
+                "owner": {
+                    "id": 10943810,
+                    "username": "Min_Aisha",
+                    "avatar": {
+                        "filename": "429d2d7a-a5fd-47a1-a6c8-3f122fe1ca6d.jpg",
+                        "url": "https://cover.imglib.info/uploads/users/10943810/429d2d7a-a5fd-47a1-a6c8-3f122fe1ca6d.jpg"
+                    }
+                },
+                "category": {
+                    "id": 4,
+                    "name": "Поиск кадров",
+                    "color": "#6f42c1",
+                    "icon": "user-plus"
+                }
+            }
+        ],
+        "slider": []
+    }
+}

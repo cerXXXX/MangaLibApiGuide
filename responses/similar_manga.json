@@ -1,0 +1,2359 @@
+{
+    "data": [
+        {
+            "id": 394,
+            "similar": "Схож по рисовке",
+            "user_id": 1,
+            "media": {
+                "id": 1283,
+                "name": "Fire Punch",
+                "rus_name": "Огненный удар",
+                "eng_name": "Fire Punch",
+                "model": "manga",
+                "slug": "fire-punch",
+                "slug_url": "1283--fire-punch",
+                "cover": {
+                    "filename": "80ef0432-1389-409f-aea9-1b1b2513e0ed",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/fire-punch/cover/80ef0432-1389-409f-aea9-1b1b2513e0ed_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/fire-punch/cover/80ef0432-1389-409f-aea9-1b1b2513e0ed.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/fire-punch/cover/80ef0432-1389-409f-aea9-1b1b2513e0ed.jpg"
+                },
+                "ageRestriction": {
+                    "id": 5,
+                    "label": "18+ (RX)"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2016 г."
+            },
+            "votes": {
+                "up": 854,
+                "down": 33,
+                "user": null
+            }
+        },
+        {
+            "id": 1041,
+            "similar": "Схож по сюжету",
+            "user_id": 1,
+            "media": {
+                "id": 3321,
+                "name": "Dorohedoro",
+                "rus_name": "Дорохедоро",
+                "eng_name": "Dorohedoro",
+                "model": "manga",
+                "slug": "dorohedoro",
+                "slug_url": "3321--dorohedoro",
+                "cover": {
+                    "filename": "0a239f29-cd9a-4ae4-9856-97d5a70be546",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/dorohedoro/cover/0a239f29-cd9a-4ae4-9856-97d5a70be546_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/dorohedoro/cover/0a239f29-cd9a-4ae4-9856-97d5a70be546.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/dorohedoro/cover/0a239f29-cd9a-4ae4-9856-97d5a70be546.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2001 г."
+            },
+            "votes": {
+                "up": 646,
+                "down": 22,
+                "user": null
+            }
+        },
+        {
+            "id": 1078,
+            "similar": "Схож по рисовке и сюжету",
+            "user_id": 1,
+            "media": {
+                "id": 4464,
+                "name": "Jujutsu Kaisen",
+                "rus_name": "Магическая битва",
+                "eng_name": "Sorcery Fight",
+                "model": "manga",
+                "slug": "jujutsu-kaisen",
+                "slug_url": "4464--jujutsu-kaisen",
+                "cover": {
+                    "filename": "ca368718-0d5e-4032-bf3c-81c3914f6d97",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/jujutsu-kaisen/cover/ca368718-0d5e-4032-bf3c-81c3914f6d97_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/jujutsu-kaisen/cover/ca368718-0d5e-4032-bf3c-81c3914f6d97.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/jujutsu-kaisen/cover/ca368718-0d5e-4032-bf3c-81c3914f6d97.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2018 г."
+            },
+            "votes": {
+                "up": 934,
+                "down": 65,
+                "user": null
+            }
+        },
+        {
+            "id": 1809,
+            "similar": "Схож по жанрам",
+            "user_id": 1,
+            "media": {
+                "id": 1730,
+                "name": "Gyangusuta",
+                "rus_name": "Гангста",
+                "eng_name": "Gangsta.",
+                "model": "manga",
+                "slug": "gangsta",
+                "slug_url": "1730--gangsta",
+                "cover": {
+                    "filename": "e68f742e-3f62-4a62-bf7a-229504a59628",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/gangsta/cover/e68f742e-3f62-4a62-bf7a-229504a59628_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/gangsta/cover/e68f742e-3f62-4a62-bf7a-229504a59628.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/gangsta/cover/e68f742e-3f62-4a62-bf7a-229504a59628.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 4,
+                    "label": "Приостановлен"
+                },
+                "releaseDateString": "2011 г."
+            },
+            "votes": {
+                "up": 106,
+                "down": 10,
+                "user": null
+            }
+        },
+        {
+            "id": 6550,
+            "similar": "Схож по рисовке и жанрам",
+            "user_id": 1,
+            "media": {
+                "id": 39470,
+                "name": "Kaijuu 8-gou",
+                "rus_name": "Кайдзю No. 8",
+                "eng_name": "Kaiju No. 8",
+                "model": "manga",
+                "slug": "8kaijuu",
+                "slug_url": "39470--8kaijuu",
+                "cover": {
+                    "filename": "c64ce955-daf6-46ad-a369-6eb4b3c5a0ca",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/8kaijuu/cover/c64ce955-daf6-46ad-a369-6eb4b3c5a0ca_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/8kaijuu/cover/c64ce955-daf6-46ad-a369-6eb4b3c5a0ca.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/8kaijuu/cover/c64ce955-daf6-46ad-a369-6eb4b3c5a0ca.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2020 г."
+            },
+            "votes": {
+                "up": 202,
+                "down": 22,
+                "user": null
+            }
+        },
+        {
+            "id": 7380,
+            "similar": "Схож по рисовке и жанрам",
+            "user_id": 1,
+            "media": {
+                "id": 3940,
+                "name": "Jigokuraku",
+                "rus_name": "Адский рай",
+                "eng_name": "Hell's Paradise: Jigokuraku",
+                "model": "manga",
+                "slug": "jigoku-raku",
+                "slug_url": "3940--jigoku-raku",
+                "cover": {
+                    "filename": "b015a782-9438-4a6c-9235-e33a2f905f8e",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/jigoku-raku/cover/b015a782-9438-4a6c-9235-e33a2f905f8e_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/jigoku-raku/cover/b015a782-9438-4a6c-9235-e33a2f905f8e.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/jigoku-raku/cover/b015a782-9438-4a6c-9235-e33a2f905f8e.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2018 г."
+            },
+            "votes": {
+                "up": 233,
+                "down": 8,
+                "user": null
+            }
+        },
+        {
+            "id": 8576,
+            "similar": "Схож по сюжету и жанрам",
+            "user_id": 1504061,
+            "media": {
+                "id": 3527,
+                "name": "Jagaaaaaan",
+                "rus_name": "Джагаааааан",
+                "eng_name": "JAGAN",
+                "model": "manga",
+                "slug": "jagaaaaaan",
+                "slug_url": "3527--jagaaaaaan",
+                "cover": {
+                    "filename": "6045c998-e8f7-4f57-821e-86788f11fd81",
+                    "thumbnail": "https://cover.imglib.info/uploads/hentai/cover/jagaaaaaan/cover/6045c998-e8f7-4f57-821e-86788f11fd81_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/hentai/cover/jagaaaaaan/cover/6045c998-e8f7-4f57-821e-86788f11fd81.jpg",
+                    "md": "https://cover.imglib.info/uploads/hentai/cover/jagaaaaaan/cover/6045c998-e8f7-4f57-821e-86788f11fd81.jpg"
+                },
+                "ageRestriction": {
+                    "id": 5,
+                    "label": "18+ (RX)"
+                },
+                "site": 4,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2017 г."
+            },
+            "votes": {
+                "up": 119,
+                "down": 7,
+                "user": null
+            }
+        },
+        {
+            "id": 9378,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 909540,
+            "media": {
+                "id": 65356,
+                "name": "Chainsaw Man dj - The Story of Himeno, Aki and Tobacco",
+                "rus_name": "Человек-бензопила - История Химено, Аки и табака",
+                "eng_name": "The Story of Himeno, Aki and Tobacco",
+                "model": "manga",
+                "slug": "chainsaw-man-the-story-of-himeno-aki-and-tobacco",
+                "slug_url": "65356--chainsaw-man-the-story-of-himeno-aki-and-tobacco",
+                "cover": {
+                    "filename": "eV0xCePcKV7L",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/chainsaw-man-the-story-of-himeno-aki-and-tobacco/cover/eV0xCePcKV7L_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/chainsaw-man-the-story-of-himeno-aki-and-tobacco/cover/eV0xCePcKV7L_250x350.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/chainsaw-man-the-story-of-himeno-aki-and-tobacco/cover/eV0xCePcKV7L_250x350.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2020 г."
+            },
+            "votes": {
+                "up": 306,
+                "down": 8,
+                "user": null
+            }
+        },
+        {
+            "id": 9890,
+            "similar": "Схож по сюжету и жанрам",
+            "user_id": 238513,
+            "media": {
+                "id": 8135,
+                "name": "Love Advice from the Great Duke of Hell",
+                "rus_name": "Любовный совет от великого герцога из Ада",
+                "eng_name": "",
+                "model": "manga",
+                "slug": "love-advice-from-the-great-duke-of-hell",
+                "slug_url": "8135--love-advice-from-the-great-duke-of-hell",
+                "cover": {
+                    "filename": "1fdd3dee-b924-493e-914c-a54fd1f2b675",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/love-advice-from-the-great-duke-of-hell/cover/1fdd3dee-b924-493e-914c-a54fd1f2b675_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/love-advice-from-the-great-duke-of-hell/cover/1fdd3dee-b924-493e-914c-a54fd1f2b675.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/love-advice-from-the-great-duke-of-hell/cover/1fdd3dee-b924-493e-914c-a54fd1f2b675.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 9,
+                    "label": "Комикс"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2018 г."
+            },
+            "votes": {
+                "up": 159,
+                "down": 6,
+                "user": null
+            }
+        },
+        {
+            "id": 10378,
+            "similar": "Схож по жанрам",
+            "user_id": 686712,
+            "media": {
+                "id": 247,
+                "name": "Shingeki no Kyojin",
+                "rus_name": "Атака Титанов",
+                "eng_name": "Attack on Titan",
+                "model": "manga",
+                "slug": "shingeki-no-kyojin",
+                "slug_url": "247--shingeki-no-kyojin",
+                "cover": {
+                    "filename": "e642cd97-1f96-41fb-a9f0-636a2105f242",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/shingeki-no-kyojin/cover/e642cd97-1f96-41fb-a9f0-636a2105f242_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/shingeki-no-kyojin/cover/e642cd97-1f96-41fb-a9f0-636a2105f242.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/shingeki-no-kyojin/cover/e642cd97-1f96-41fb-a9f0-636a2105f242.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2009 г."
+            },
+            "votes": {
+                "up": 375,
+                "down": 18,
+                "user": null
+            }
+        },
+        {
+            "id": 10955,
+            "similar": "Схож по сюжету",
+            "user_id": 40388,
+            "media": {
+                "id": 150,
+                "name": "Kiseijuu",
+                "rus_name": "Паразит",
+                "eng_name": "Parasite",
+                "model": "manga",
+                "slug": "kiseijuu",
+                "slug_url": "150--kiseijuu",
+                "cover": {
+                    "filename": "87fb6a68-c4c1-4243-9606-634c40a86945",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/kiseijuu/cover/87fb6a68-c4c1-4243-9606-634c40a86945_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/kiseijuu/cover/87fb6a68-c4c1-4243-9606-634c40a86945.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/kiseijuu/cover/87fb6a68-c4c1-4243-9606-634c40a86945.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "1988 г."
+            },
+            "votes": {
+                "up": 222,
+                "down": 4,
+                "user": null
+            }
+        },
+        {
+            "id": 12747,
+            "similar": "Схож по сюжету и рисовке",
+            "user_id": 407155,
+            "media": {
+                "id": 36419,
+                "name": "Tougen Anki",
+                "rus_name": "Тёмный демон",
+                "eng_name": "Togen Demon",
+                "model": "manga",
+                "slug": "tougen-anki",
+                "slug_url": "36419--tougen-anki",
+                "cover": {
+                    "filename": "0b841c42-97ef-438b-a2a5-29faae547f0c",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/tougen-anki/cover/0b841c42-97ef-438b-a2a5-29faae547f0c_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/tougen-anki/cover/0b841c42-97ef-438b-a2a5-29faae547f0c.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/tougen-anki/cover/0b841c42-97ef-438b-a2a5-29faae547f0c.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2020 г."
+            },
+            "votes": {
+                "up": 79,
+                "down": 4,
+                "user": null
+            }
+        },
+        {
+            "id": 15522,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 1902980,
+            "media": {
+                "id": 442,
+                "name": "Ajin",
+                "rus_name": "Получеловек",
+                "eng_name": "Ajin: Demi-Human",
+                "model": "manga",
+                "slug": "ajin",
+                "slug_url": "442--ajin",
+                "cover": {
+                    "filename": "d238a5c8-bcf0-4ccb-b07c-3dbae991cdbe",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/ajin/cover/d238a5c8-bcf0-4ccb-b07c-3dbae991cdbe_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/ajin/cover/d238a5c8-bcf0-4ccb-b07c-3dbae991cdbe.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/ajin/cover/d238a5c8-bcf0-4ccb-b07c-3dbae991cdbe.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2012 г."
+            },
+            "votes": {
+                "up": 163,
+                "down": 1,
+                "user": null
+            }
+        },
+        {
+            "id": 17415,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 1553561,
+            "media": {
+                "id": 18009,
+                "name": "Jujutsu Kaisen 0: Tokyo Toritsu Jujutsu Koutou Senmon Gakkou",
+                "rus_name": "Магическая битва 0: Токийский магический технический колледж",
+                "eng_name": "Tokyo Metropolitan Magic Technical School",
+                "model": "manga",
+                "slug": "jujutsu-kaisen-0-toritsu-jujutsu-koutou-senmon-gakkou-toritsu-jujutsu-koutou-senmon-gakkou",
+                "slug_url": "18009--jujutsu-kaisen-0-toritsu-jujutsu-koutou-senmon-gakkou-toritsu-jujutsu-koutou-senmon-gakkou",
+                "cover": {
+                    "filename": "edb11e9d-1d93-4438-aeb3-b5412b5fc8d5",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/jujutsu-kaisen-0-toritsu-jujutsu-koutou-senmon-gakkou-toritsu-jujutsu-koutou-senmon-gakkou/cover/edb11e9d-1d93-4438-aeb3-b5412b5fc8d5_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/jujutsu-kaisen-0-toritsu-jujutsu-koutou-senmon-gakkou-toritsu-jujutsu-koutou-senmon-gakkou/cover/edb11e9d-1d93-4438-aeb3-b5412b5fc8d5.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/jujutsu-kaisen-0-toritsu-jujutsu-koutou-senmon-gakkou-toritsu-jujutsu-koutou-senmon-gakkou/cover/edb11e9d-1d93-4438-aeb3-b5412b5fc8d5.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2017 г."
+            },
+            "votes": {
+                "up": 175,
+                "down": 2,
+                "user": null
+            }
+        },
+        {
+            "id": 20088,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 976351,
+            "media": {
+                "id": 70510,
+                "name": "Dandadan",
+                "rus_name": "Дандадан",
+                "eng_name": "Dandadan",
+                "model": "manga",
+                "slug": "dandadan",
+                "slug_url": "70510--dandadan",
+                "cover": {
+                    "filename": "0a6b177e-9c8d-4ccc-8a86-128e98313043",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/dandadan/cover/0a6b177e-9c8d-4ccc-8a86-128e98313043_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/dandadan/cover/0a6b177e-9c8d-4ccc-8a86-128e98313043.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/dandadan/cover/0a6b177e-9c8d-4ccc-8a86-128e98313043.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2021 г."
+            },
+            "votes": {
+                "up": 113,
+                "down": 4,
+                "user": null
+            }
+        },
+        {
+            "id": 21399,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 361441,
+            "media": {
+                "id": 197,
+                "name": "Shinseiki Evangelion",
+                "rus_name": "Евангелион",
+                "eng_name": "Neon Genesis Evangelion",
+                "model": "manga",
+                "slug": "evangelion",
+                "slug_url": "197--evangelion",
+                "cover": {
+                    "filename": "2023750b-2ae3-48c5-9ae6-2d17aeee2e17",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/evangelion/cover/2023750b-2ae3-48c5-9ae6-2d17aeee2e17_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/evangelion/cover/2023750b-2ae3-48c5-9ae6-2d17aeee2e17.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/evangelion/cover/2023750b-2ae3-48c5-9ae6-2d17aeee2e17.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "1994 г."
+            },
+            "votes": {
+                "up": 259,
+                "down": 3,
+                "user": null
+            }
+        },
+        {
+            "id": 21526,
+            "similar": "Схож по сюжету",
+            "user_id": 1509888,
+            "media": {
+                "id": 14894,
+                "name": "Kemono Jihen",
+                "rus_name": "Инцидент Кэмоно",
+                "eng_name": "Demon Incidents",
+                "model": "manga",
+                "slug": "kemono-jihen",
+                "slug_url": "14894--kemono-jihen",
+                "cover": {
+                    "filename": "028c073c-cd8d-4fab-b1b8-dbd1549ba568",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/kemono-jihen/cover/028c073c-cd8d-4fab-b1b8-dbd1549ba568_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/kemono-jihen/cover/028c073c-cd8d-4fab-b1b8-dbd1549ba568.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/kemono-jihen/cover/028c073c-cd8d-4fab-b1b8-dbd1549ba568.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": true,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2016 г."
+            },
+            "votes": {
+                "up": 83,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 21601,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 460337,
+            "media": {
+                "id": 35353,
+                "name": "Tsui no Taimashi Ender Geister",
+                "rus_name": "Последний экзорцист",
+                "eng_name": "The Last Exorcist - Ender Geyster –",
+                "model": "manga",
+                "slug": "tsui-no-taimashi-ender-geister",
+                "slug_url": "35353--tsui-no-taimashi-ender-geister",
+                "cover": {
+                    "filename": "462744eb-cc21-40b2-93e3-f48c5c0ff319",
+                    "thumbnail": "https://cover.imglib.info/uploads/hentai/cover/tsui-no-taimashi-ender-geister/cover/462744eb-cc21-40b2-93e3-f48c5c0ff319_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/hentai/cover/tsui-no-taimashi-ender-geister/cover/462744eb-cc21-40b2-93e3-f48c5c0ff319.jpg",
+                    "md": "https://cover.imglib.info/uploads/hentai/cover/tsui-no-taimashi-ender-geister/cover/462744eb-cc21-40b2-93e3-f48c5c0ff319.jpg"
+                },
+                "ageRestriction": {
+                    "id": 5,
+                    "label": "18+ (RX)"
+                },
+                "site": 4,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2019 г."
+            },
+            "votes": {
+                "up": 59,
+                "down": 1,
+                "user": null
+            }
+        },
+        {
+            "id": 23239,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 2020041,
+            "media": {
+                "id": 761,
+                "name": "Noragami",
+                "rus_name": "Бездомный Бог",
+                "eng_name": "Stray God",
+                "model": "manga",
+                "slug": "noragami",
+                "slug_url": "761--noragami",
+                "cover": {
+                    "filename": "fc203692-2824-4832-ba81-9592f19ca5bc",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/noragami/cover/fc203692-2824-4832-ba81-9592f19ca5bc_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/noragami/cover/fc203692-2824-4832-ba81-9592f19ca5bc.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/noragami/cover/fc203692-2824-4832-ba81-9592f19ca5bc.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2010 г."
+            },
+            "votes": {
+                "up": 151,
+                "down": 4,
+                "user": null
+            }
+        },
+        {
+            "id": 31421,
+            "similar": "Схож по сюжету",
+            "user_id": 977511,
+            "media": {
+                "id": 5400,
+                "name": "Tokyo Revengers",
+                "rus_name": "Токийские мстители",
+                "eng_name": "Tokyo Revengers",
+                "model": "manga",
+                "slug": "toukyou-revengers",
+                "slug_url": "5400--toukyou-revengers",
+                "cover": {
+                    "filename": "86472b03-f1d3-41cb-8da5-4065ee54f974",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/toukyou-revengers/cover/86472b03-f1d3-41cb-8da5-4065ee54f974_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/toukyou-revengers/cover/86472b03-f1d3-41cb-8da5-4065ee54f974.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/toukyou-revengers/cover/86472b03-f1d3-41cb-8da5-4065ee54f974.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2017 г."
+            },
+            "votes": {
+                "up": 222,
+                "down": 20,
+                "user": null
+            }
+        },
+        {
+            "id": 31566,
+            "similar": "Схож по сюжету и жанрам",
+            "user_id": 2889090,
+            "media": {
+                "id": 706,
+                "name": "Onepunch-Man",
+                "rus_name": "Ванпанчмен",
+                "eng_name": "Onepunchman",
+                "model": "manga",
+                "slug": "onepunchman",
+                "slug_url": "706--onepunchman",
+                "cover": {
+                    "filename": "629e8154-060c-4ba1-94df-2fdfd159410e",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/onepunchman/cover/629e8154-060c-4ba1-94df-2fdfd159410e_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/onepunchman/cover/629e8154-060c-4ba1-94df-2fdfd159410e.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/onepunchman/cover/629e8154-060c-4ba1-94df-2fdfd159410e.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [
+                    {
+                        "id": 1,
+                        "label": "Содержит нецензурную брань",
+                        "formulation": "Содержит нецензурную брань"
+                    }
+                ],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2012 г."
+            },
+            "votes": {
+                "up": 104,
+                "down": 4,
+                "user": null
+            }
+        },
+        {
+            "id": 31567,
+            "similar": "Схож по сюжету и рисовке",
+            "user_id": 2889090,
+            "media": {
+                "id": 1347,
+                "name": "Mobu Saiko Hyaku",
+                "rus_name": "Моб Психо 100",
+                "eng_name": "Mob Psycho 100",
+                "model": "manga",
+                "slug": "mob-psycho-100",
+                "slug_url": "1347--mob-psycho-100",
+                "cover": {
+                    "filename": "2a9f0ff0-1fd1-4290-824f-7d1803190f08",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/mob-psycho-100/cover/2a9f0ff0-1fd1-4290-824f-7d1803190f08_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/mob-psycho-100/cover/2a9f0ff0-1fd1-4290-824f-7d1803190f08.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/mob-psycho-100/cover/2a9f0ff0-1fd1-4290-824f-7d1803190f08.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2012 г."
+            },
+            "votes": {
+                "up": 137,
+                "down": 7,
+                "user": null
+            }
+        },
+        {
+            "id": 31826,
+            "similar": "Схож по жанрам",
+            "user_id": 799063,
+            "media": {
+                "id": 18900,
+                "name": "After Darkness",
+                "rus_name": "С уходом тьмы",
+                "eng_name": "After Darkness",
+                "model": "manga",
+                "slug": "after-darkness",
+                "slug_url": "18900--after-darkness",
+                "cover": {
+                    "filename": "8eZHQHhElu02",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/after-darkness/cover/8eZHQHhElu02_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/after-darkness/cover/8eZHQHhElu02_250x350.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/after-darkness/cover/8eZHQHhElu02_250x350.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 4,
+                    "label": "OEL-манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2019 г."
+            },
+            "votes": {
+                "up": 42,
+                "down": 1,
+                "user": null
+            }
+        },
+        {
+            "id": 33396,
+            "similar": "Схож по жанрам и рисовке",
+            "user_id": 2265615,
+            "media": {
+                "id": 82421,
+                "name": "Li: vers",
+                "rus_name": "Ли: верс",
+                "eng_name": "Li: vers",
+                "model": "manga",
+                "slug": "liver",
+                "slug_url": "82421--liver",
+                "cover": {
+                    "filename": "0CJfA8Ihj4uf",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/liver/cover/0CJfA8Ihj4uf_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/liver/cover/0CJfA8Ihj4uf_250x350.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/liver/cover/0CJfA8Ihj4uf_250x350.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 8,
+                    "label": "Руманга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2021 г.",
+                "is_authorship": false
+            },
+            "votes": {
+                "up": 22,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 35457,
+            "similar": "Схож по рисовке",
+            "user_id": 238513,
+            "media": {
+                "id": 86572,
+                "name": "Look back",
+                "rus_name": "Оглянись",
+                "eng_name": "Look back",
+                "model": "manga",
+                "slug": "look-back",
+                "slug_url": "86572--look-back",
+                "cover": {
+                    "filename": "627bb761-497a-4b35-8949-0746f91c12d7",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/look-back/cover/627bb761-497a-4b35-8949-0746f91c12d7_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/look-back/cover/627bb761-497a-4b35-8949-0746f91c12d7.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/look-back/cover/627bb761-497a-4b35-8949-0746f91c12d7.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2021 г."
+            },
+            "votes": {
+                "up": 105,
+                "down": 3,
+                "user": null
+            }
+        },
+        {
+            "id": 35799,
+            "similar": "Схож по сюжету",
+            "user_id": 638542,
+            "media": {
+                "id": 4844,
+                "name": "Shokuryou Jinrui",
+                "rus_name": "Человечество на закуску",
+                "eng_name": "Human Race for Food",
+                "model": "manga",
+                "slug": "shokuryou-jinrui",
+                "slug_url": "4844--shokuryou-jinrui",
+                "cover": {
+                    "filename": "4d449469-2132-494b-bff9-9030b5494637",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/shokuryou-jinrui/cover/4d449469-2132-494b-bff9-9030b5494637_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/shokuryou-jinrui/cover/4d449469-2132-494b-bff9-9030b5494637.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/shokuryou-jinrui/cover/4d449469-2132-494b-bff9-9030b5494637.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2014 г."
+            },
+            "votes": {
+                "up": 66,
+                "down": 5,
+                "user": null
+            }
+        },
+        {
+            "id": 37474,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 1314390,
+            "media": {
+                "id": 522,
+                "name": "Nightmare Funk",
+                "rus_name": "Фанк с кошмаром",
+                "eng_name": "Nightmare Funk",
+                "model": "manga",
+                "slug": "nightmare-funk",
+                "slug_url": "522--nightmare-funk",
+                "cover": {
+                    "filename": "8f601a2c-8775-423a-a752-3219e22dd525",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/nightmare-funk/cover/8f601a2c-8775-423a-a752-3219e22dd525_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/nightmare-funk/cover/8f601a2c-8775-423a-a752-3219e22dd525.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/nightmare-funk/cover/8f601a2c-8775-423a-a752-3219e22dd525.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2014 г."
+            },
+            "votes": {
+                "up": 26,
+                "down": 1,
+                "user": null
+            }
+        },
+        {
+            "id": 37528,
+            "similar": "Схож по жанрам",
+            "user_id": 1309837,
+            "media": {
+                "id": 3754,
+                "name": "Seuwiteu Hom",
+                "rus_name": "Милый дом",
+                "eng_name": "Sweet Home",
+                "model": "manga",
+                "slug": "sweet-home-kim-carnby-",
+                "slug_url": "3754--sweet-home-kim-carnby-",
+                "cover": {
+                    "filename": "bd809b25-2e0b-4422-911a-414998f2e693",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/sweet-home-kim-carnby-/cover/bd809b25-2e0b-4422-911a-414998f2e693_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/sweet-home-kim-carnby-/cover/bd809b25-2e0b-4422-911a-414998f2e693.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/sweet-home-kim-carnby-/cover/bd809b25-2e0b-4422-911a-414998f2e693.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 5,
+                    "label": "Манхва"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2017 г."
+            },
+            "votes": {
+                "up": 232,
+                "down": 6,
+                "user": null
+            }
+        },
+        {
+            "id": 39031,
+            "similar": "Схож по жанрам",
+            "user_id": 388222,
+            "media": {
+                "id": 90511,
+                "name": "Owen",
+                "rus_name": "Оуэн",
+                "eng_name": "Owen",
+                "model": "manga",
+                "slug": "owen",
+                "slug_url": "90511--owen",
+                "cover": {
+                    "filename": "SjIO5LfHjeMR",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/owen/cover/SjIO5LfHjeMR_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/owen/cover/SjIO5LfHjeMR_250x350.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/owen/cover/SjIO5LfHjeMR_250x350.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 4,
+                    "label": "OEL-манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2019 г."
+            },
+            "votes": {
+                "up": 31,
+                "down": 1,
+                "user": null
+            }
+        },
+        {
+            "id": 40302,
+            "similar": "Схож по жанрам",
+            "user_id": 568163,
+            "media": {
+                "id": 315,
+                "name": "Deadman Wonderland",
+                "rus_name": "Страна чудес смертников",
+                "eng_name": "Deadman Wonderland",
+                "model": "manga",
+                "slug": "deadman-wonderland",
+                "slug_url": "315--deadman-wonderland",
+                "cover": {
+                    "filename": "a987c3fc-60b6-4de6-b2b6-e02e97dff2de",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/deadman-wonderland/cover/a987c3fc-60b6-4de6-b2b6-e02e97dff2de_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/deadman-wonderland/cover/a987c3fc-60b6-4de6-b2b6-e02e97dff2de.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/deadman-wonderland/cover/a987c3fc-60b6-4de6-b2b6-e02e97dff2de.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": true,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2006 г."
+            },
+            "votes": {
+                "up": 58,
+                "down": 1,
+                "user": null
+            }
+        },
+        {
+            "id": 41624,
+            "similar": "Схож по жанрам",
+            "user_id": 731545,
+            "media": {
+                "id": 41,
+                "name": "Kuroshitsuji",
+                "rus_name": "Тёмный дворецкий",
+                "eng_name": "Black Butler",
+                "model": "manga",
+                "slug": "kuroshitsuji",
+                "slug_url": "41--kuroshitsuji",
+                "cover": {
+                    "filename": "fac318ad-ca31-49b2-8bdb-4d6647f0039c",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/kuroshitsuji/cover/fac318ad-ca31-49b2-8bdb-4d6647f0039c_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/kuroshitsuji/cover/fac318ad-ca31-49b2-8bdb-4d6647f0039c.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/kuroshitsuji/cover/fac318ad-ca31-49b2-8bdb-4d6647f0039c.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2006 г."
+            },
+            "votes": {
+                "up": 72,
+                "down": 9,
+                "user": null
+            }
+        },
+        {
+            "id": 41802,
+            "similar": "Схож по жанрам и рисовке",
+            "user_id": 388222,
+            "media": {
+                "id": 91245,
+                "name": "Paen piteo",
+                "rus_name": "Пэн Питер",
+                "eng_name": "Pan peter",
+                "model": "manga",
+                "slug": "piteo-paen",
+                "slug_url": "91245--piteo-paen",
+                "cover": {
+                    "filename": "r2KwC26Cs5A3",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/piteo-paen/cover/r2KwC26Cs5A3_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/piteo-paen/cover/r2KwC26Cs5A3_250x350.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/piteo-paen/cover/r2KwC26Cs5A3_250x350.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 5,
+                    "label": "Манхва"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2017 г."
+            },
+            "votes": {
+                "up": 20,
+                "down": 6,
+                "user": null
+            }
+        },
+        {
+            "id": 44132,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 2506205,
+            "media": {
+                "id": 1573,
+                "name": "JoJo no Kimyou na Bouken Sono 8: JoJolion",
+                "rus_name": "Невероятные Приключения ДжоДжо — Часть 8: ДжоДжолион",
+                "eng_name": "JoJo's Bizarre Adventure — Part 8: JoJolion",
+                "model": "manga",
+                "slug": "jojo-no-kimyou-na-bouken-jojorion",
+                "slug_url": "1573--jojo-no-kimyou-na-bouken-jojorion",
+                "cover": {
+                    "filename": "2817fcb4-0e67-4e72-b8a5-fb2070acaf04",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/jojo-no-kimyou-na-bouken-jojorion/cover/2817fcb4-0e67-4e72-b8a5-fb2070acaf04_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/jojo-no-kimyou-na-bouken-jojorion/cover/2817fcb4-0e67-4e72-b8a5-fb2070acaf04.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/jojo-no-kimyou-na-bouken-jojorion/cover/2817fcb4-0e67-4e72-b8a5-fb2070acaf04.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2011 г."
+            },
+            "votes": {
+                "up": 91,
+                "down": 4,
+                "user": null
+            }
+        },
+        {
+            "id": 50070,
+            "similar": "Схож по рисовке и сюжету",
+            "user_id": 534708,
+            "media": {
+                "id": 713,
+                "name": "Sumōkin' Parewedo",
+                "rus_name": "Шествие дымящих",
+                "eng_name": "Smokin' Parade",
+                "model": "manga",
+                "slug": "smokin-parade",
+                "slug_url": "713--smokin-parade",
+                "cover": {
+                    "filename": "ef9321f8-85e0-47d9-b95f-42ce98639d66",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/smokin-parade/cover/ef9321f8-85e0-47d9-b95f-42ce98639d66_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/smokin-parade/cover/ef9321f8-85e0-47d9-b95f-42ce98639d66.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/smokin-parade/cover/ef9321f8-85e0-47d9-b95f-42ce98639d66.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2015 г."
+            },
+            "votes": {
+                "up": 35,
+                "down": 2,
+                "user": null
+            }
+        },
+        {
+            "id": 50266,
+            "similar": "Схож по жанрам",
+            "user_id": 2574630,
+            "media": {
+                "id": 5390,
+                "name": "Pumpkin Night",
+                "rus_name": "Тыквенная ночь",
+                "eng_name": "Pumpkin Night",
+                "model": "manga",
+                "slug": "pumpkin-night",
+                "slug_url": "5390--pumpkin-night",
+                "cover": {
+                    "filename": "ab56d32b-ee82-47bd-9567-c91a92ba8282",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/pumpkin-night/cover/ab56d32b-ee82-47bd-9567-c91a92ba8282_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/pumpkin-night/cover/ab56d32b-ee82-47bd-9567-c91a92ba8282.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/pumpkin-night/cover/ab56d32b-ee82-47bd-9567-c91a92ba8282.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 4,
+                    "label": "Приостановлен"
+                },
+                "releaseDateString": "2016 г."
+            },
+            "votes": {
+                "up": 126,
+                "down": 12,
+                "user": null
+            }
+        },
+        {
+            "id": 62223,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 3209127,
+            "media": {
+                "id": 23976,
+                "name": "Shounen no Abyss",
+                "rus_name": "Юношеская бездна",
+                "eng_name": "Boy's Abyss",
+                "model": "manga",
+                "slug": "shonen-no-abyss",
+                "slug_url": "23976--shonen-no-abyss",
+                "cover": {
+                    "filename": "0347c0c7-b196-47bf-90d6-b87a855e0f26",
+                    "thumbnail": "https://cover.imglib.info/uploads/hentai/cover/shonen-no-abyss/cover/0347c0c7-b196-47bf-90d6-b87a855e0f26_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/hentai/cover/shonen-no-abyss/cover/0347c0c7-b196-47bf-90d6-b87a855e0f26.jpg",
+                    "md": "https://cover.imglib.info/uploads/hentai/cover/shonen-no-abyss/cover/0347c0c7-b196-47bf-90d6-b87a855e0f26.jpg"
+                },
+                "ageRestriction": {
+                    "id": 5,
+                    "label": "18+ (RX)"
+                },
+                "site": 4,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2020 г."
+            },
+            "votes": {
+                "up": 38,
+                "down": 4,
+                "user": null
+            }
+        },
+        {
+            "id": 62995,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 1514956,
+            "media": {
+                "id": 101436,
+                "name": "Ayashimon",
+                "rus_name": "Аясимон",
+                "eng_name": "Ayashimon",
+                "model": "manga",
+                "slug": "ayashimon",
+                "slug_url": "101436--ayashimon",
+                "cover": {
+                    "filename": "6ddbccaf-0a1b-4e26-8bbe-72cb2a8db25a",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/ayashimon/cover/6ddbccaf-0a1b-4e26-8bbe-72cb2a8db25a_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/ayashimon/cover/6ddbccaf-0a1b-4e26-8bbe-72cb2a8db25a.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/ayashimon/cover/6ddbccaf-0a1b-4e26-8bbe-72cb2a8db25a.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 5,
+                    "label": "Выпуск прекращён"
+                },
+                "releaseDateString": "2021 г."
+            },
+            "votes": {
+                "up": 36,
+                "down": 1,
+                "user": null
+            }
+        },
+        {
+            "id": 63659,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 1110990,
+            "media": {
+                "id": 90228,
+                "name": "- OTTOMAN -",
+                "rus_name": "Оттомэн",
+                "eng_name": "- OTTOMAN -",
+                "model": "manga",
+                "slug": "ottoman",
+                "slug_url": "90228--ottoman",
+                "cover": {
+                    "filename": "90655387-a1a1-4eb1-a5e2-cb3bb26b4b6c",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/ottoman/cover/90655387-a1a1-4eb1-a5e2-cb3bb26b4b6c_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/ottoman/cover/90655387-a1a1-4eb1-a5e2-cb3bb26b4b6c.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/ottoman/cover/90655387-a1a1-4eb1-a5e2-cb3bb26b4b6c.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2021 г."
+            },
+            "votes": {
+                "up": 22,
+                "down": 2,
+                "user": null
+            }
+        },
+        {
+            "id": 64699,
+            "similar": "Схож по жанрам и рисовке",
+            "user_id": 3355333,
+            "media": {
+                "id": 8889,
+                "name": "Bougyaku no Kokekko",
+                "rus_name": "Нападение петухов",
+                "eng_name": "Attack on Cock",
+                "model": "manga",
+                "slug": "bougyaku-no-kokekko",
+                "slug_url": "8889--bougyaku-no-kokekko",
+                "cover": {
+                    "filename": "3694899f-cf71-4e02-a34b-a8089b0e8948",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/bougyaku-no-kokekko/cover/3694899f-cf71-4e02-a34b-a8089b0e8948_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/bougyaku-no-kokekko/cover/3694899f-cf71-4e02-a34b-a8089b0e8948.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/bougyaku-no-kokekko/cover/3694899f-cf71-4e02-a34b-a8089b0e8948.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2017 г."
+            },
+            "votes": {
+                "up": 42,
+                "down": 1,
+                "user": null
+            }
+        },
+        {
+            "id": 66852,
+            "similar": "Схож по сюжету и жанрам",
+            "user_id": 3882377,
+            "media": {
+                "id": 110292,
+                "name": "Chainsaw Man doujinshi",
+                "rus_name": "Человек-бензопила додзинси",
+                "eng_name": "Chainsaw Man doujinshi",
+                "model": "manga",
+                "slug": "chainsaw-man-doujinshi",
+                "slug_url": "110292--chainsaw-man-doujinshi",
+                "cover": {
+                    "filename": "jsANeIEN56Ln",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/chainsaw-man-doujinshi/cover/jsANeIEN56Ln_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/chainsaw-man-doujinshi/cover/jsANeIEN56Ln_250x350.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/chainsaw-man-doujinshi/cover/jsANeIEN56Ln_250x350.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": true,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2021 г."
+            },
+            "votes": {
+                "up": 54,
+                "down": 2,
+                "user": null
+            }
+        },
+        {
+            "id": 69790,
+            "similar": "Схож по сюжету",
+            "user_id": 2449021,
+            "media": {
+                "id": 657,
+                "name": "Toukyou Kushu: Re",
+                "rus_name": "Токийский гуль: Перерождение",
+                "eng_name": "Tokyo Ghoul: re",
+                "model": "manga",
+                "slug": "toukyou-kushu-re",
+                "slug_url": "657--toukyou-kushu-re",
+                "cover": {
+                    "filename": "6e1186aa-f3ac-496c-aaff-191863d393de",
+                    "thumbnail": "https://cover.imglib.info/uploads/hentai/cover/toukyou-kushu-re/cover/6e1186aa-f3ac-496c-aaff-191863d393de_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/hentai/cover/toukyou-kushu-re/cover/6e1186aa-f3ac-496c-aaff-191863d393de.jpg",
+                    "md": "https://cover.imglib.info/uploads/hentai/cover/toukyou-kushu-re/cover/6e1186aa-f3ac-496c-aaff-191863d393de.jpg"
+                },
+                "ageRestriction": {
+                    "id": 5,
+                    "label": "18+ (RX)"
+                },
+                "site": 4,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2014 г."
+            },
+            "votes": {
+                "up": 74,
+                "down": 4,
+                "user": null
+            }
+        },
+        {
+            "id": 72677,
+            "similar": "Схож по сюжету и жанрам",
+            "user_id": 806565,
+            "media": {
+                "id": 44144,
+                "name": "Jujika no Rokunin",
+                "rus_name": "Распятие шести",
+                "eng_name": "Cross of Six People",
+                "model": "manga",
+                "slug": "juujika-no-rokunin",
+                "slug_url": "44144--juujika-no-rokunin",
+                "cover": {
+                    "filename": "d6e0662f-51db-432e-be62-bcd2f85a2c3c",
+                    "thumbnail": "https://cover.imglib.info/uploads/hentai/cover/juujika-no-rokunin/cover/d6e0662f-51db-432e-be62-bcd2f85a2c3c_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/hentai/cover/juujika-no-rokunin/cover/d6e0662f-51db-432e-be62-bcd2f85a2c3c.jpg",
+                    "md": "https://cover.imglib.info/uploads/hentai/cover/juujika-no-rokunin/cover/d6e0662f-51db-432e-be62-bcd2f85a2c3c.jpg"
+                },
+                "ageRestriction": {
+                    "id": 5,
+                    "label": "18+ (RX)"
+                },
+                "site": 4,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2020 г."
+            },
+            "votes": {
+                "up": 102,
+                "down": 11,
+                "user": null
+            }
+        },
+        {
+            "id": 111701,
+            "similar": "Схож по сюжету и жанрам",
+            "user_id": 2609600,
+            "media": {
+                "id": 106,
+                "name": "GANTZ",
+                "rus_name": "Ганц",
+                "eng_name": "Gantz",
+                "model": "manga",
+                "slug": "gantz",
+                "slug_url": "106--gantz",
+                "cover": {
+                    "filename": "62d27e4f-f427-436a-8e11-5b88ead4691a",
+                    "thumbnail": "https://cover.imglib.info/uploads/hentai/cover/gantz/cover/62d27e4f-f427-436a-8e11-5b88ead4691a_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/hentai/cover/gantz/cover/62d27e4f-f427-436a-8e11-5b88ead4691a.jpg",
+                    "md": "https://cover.imglib.info/uploads/hentai/cover/gantz/cover/62d27e4f-f427-436a-8e11-5b88ead4691a.jpg"
+                },
+                "ageRestriction": {
+                    "id": 5,
+                    "label": "18+ (RX)"
+                },
+                "site": 4,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2000 г."
+            },
+            "votes": {
+                "up": 27,
+                "down": 2,
+                "user": null
+            }
+        },
+        {
+            "id": 125964,
+            "similar": "Схож по жанрам",
+            "user_id": 4035809,
+            "media": {
+                "id": 2035,
+                "name": "Hulejasig",
+                "rus_name": "Сволочь",
+                "eng_name": "Bastard",
+                "model": "manga",
+                "slug": "bastard-hwang-youngchan-",
+                "slug_url": "2035--bastard-hwang-youngchan-",
+                "cover": {
+                    "filename": "a6531e87-9a32-45bf-9b76-fd2235d650db",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/bastard-hwang-youngchan-/cover/a6531e87-9a32-45bf-9b76-fd2235d650db_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/bastard-hwang-youngchan-/cover/a6531e87-9a32-45bf-9b76-fd2235d650db.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/bastard-hwang-youngchan-/cover/a6531e87-9a32-45bf-9b76-fd2235d650db.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 5,
+                    "label": "Манхва"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2014 г."
+            },
+            "votes": {
+                "up": 40,
+                "down": 5,
+                "user": null
+            }
+        },
+        {
+            "id": 174999,
+            "similar": "Схож по рисовке",
+            "user_id": 879576,
+            "media": {
+                "id": 178566,
+                "name": "Kagurabachi",
+                "rus_name": "Кагурабати",
+                "eng_name": "Kagurabachi",
+                "model": "manga",
+                "slug": "kagura-bachi",
+                "slug_url": "178566--kagura-bachi",
+                "cover": {
+                    "filename": "e8ef14fd-7f57-4188-9d0e-e31ec263c8a1",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/kagura-bachi/cover/e8ef14fd-7f57-4188-9d0e-e31ec263c8a1_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/kagura-bachi/cover/e8ef14fd-7f57-4188-9d0e-e31ec263c8a1.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/kagura-bachi/cover/e8ef14fd-7f57-4188-9d0e-e31ec263c8a1.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2023 г."
+            },
+            "votes": {
+                "up": 16,
+                "down": 5,
+                "user": null
+            }
+        },
+        {
+            "id": 218590,
+            "similar": "Схож по жанрам и рисовке",
+            "user_id": 2539838,
+            "media": {
+                "id": 91792,
+                "name": "Afuta goddo",
+                "rus_name": "Выше богов",
+                "eng_name": "After god's",
+                "model": "manga",
+                "slug": "afutagoddo",
+                "slug_url": "91792--afutagoddo",
+                "cover": {
+                    "filename": "ea000d76-6661-4679-b5f3-a126fff60117",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/afutagoddo/cover/ea000d76-6661-4679-b5f3-a126fff60117_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/afutagoddo/cover/ea000d76-6661-4679-b5f3-a126fff60117.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/afutagoddo/cover/ea000d76-6661-4679-b5f3-a126fff60117.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2021 г."
+            },
+            "votes": {
+                "up": 4,
+                "down": 1,
+                "user": null
+            }
+        },
+        {
+            "id": 227048,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 6546799,
+            "media": {
+                "id": 202813,
+                "name": "byeoljeongjig gongmuwon",
+                "rus_name": "Специальный госслужащий",
+                "eng_name": "Special civil servant",
+                "model": "manga",
+                "slug": "byeoljeongjig-gongmuwon",
+                "slug_url": "202813--byeoljeongjig-gongmuwon",
+                "cover": {
+                    "filename": "99cdf85f-7248-42d4-97a8-d7ef0dfde272",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/byeoljeongjig-gongmuwon/cover/99cdf85f-7248-42d4-97a8-d7ef0dfde272_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/byeoljeongjig-gongmuwon/cover/99cdf85f-7248-42d4-97a8-d7ef0dfde272.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/byeoljeongjig-gongmuwon/cover/99cdf85f-7248-42d4-97a8-d7ef0dfde272.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 5,
+                    "label": "Манхва"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 4,
+                    "label": "Приостановлен"
+                },
+                "releaseDateString": "2024 г."
+            },
+            "votes": {
+                "up": 12,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 233592,
+            "similar": "Схож по сюжету",
+            "user_id": 7351257,
+            "media": {
+                "id": 1366,
+                "name": "Onepunch-Man (ONE)",
+                "rus_name": "Ванпанчмен (ONE)",
+                "eng_name": "One Punch Man (ONE)",
+                "model": "manga",
+                "slug": "one-punchman-one",
+                "slug_url": "1366--one-punchman-one",
+                "cover": {
+                    "filename": "1a825887-8e26-4af1-b819-c30507cfe604",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/one-punchman-one/cover/1a825887-8e26-4af1-b819-c30507cfe604_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/one-punchman-one/cover/1a825887-8e26-4af1-b819-c30507cfe604.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/one-punchman-one/cover/1a825887-8e26-4af1-b819-c30507cfe604.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2009 г."
+            },
+            "votes": {
+                "up": 0,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 234972,
+            "similar": "Схож по рисовке",
+            "user_id": 6519174,
+            "media": {
+                "id": 218787,
+                "name": "Durama Kuin",
+                "rus_name": "Драма Квин",
+                "eng_name": "Drama Queen",
+                "model": "manga",
+                "slug": "durama-kuin",
+                "slug_url": "218787--durama-kuin",
+                "cover": {
+                    "filename": "fb87bd93-9ec4-4dee-bc3c-cc27692688d5",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/durama-kuin/cover/fb87bd93-9ec4-4dee-bc3c-cc27692688d5_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/durama-kuin/cover/fb87bd93-9ec4-4dee-bc3c-cc27692688d5.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/durama-kuin/cover/fb87bd93-9ec4-4dee-bc3c-cc27692688d5.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2024 г."
+            },
+            "votes": {
+                "up": 20,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 238600,
+            "similar": "Схож по жанрам и сюжету",
+            "user_id": 8501812,
+            "media": {
+                "id": 94669,
+                "name": "Furu Naito",
+                "rus_name": "Ночь дурака",
+                "eng_name": "Fool Night",
+                "model": "manga",
+                "slug": "fool-night",
+                "slug_url": "94669--fool-night",
+                "cover": {
+                    "filename": "416d9530-f0af-4439-b015-44053812b833",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/fool-night/cover/416d9530-f0af-4439-b015-44053812b833_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/fool-night/cover/416d9530-f0af-4439-b015-44053812b833.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/fool-night/cover/416d9530-f0af-4439-b015-44053812b833.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2020 г."
+            },
+            "votes": {
+                "up": 0,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 239551,
+            "similar": "Схож по жанрам",
+            "user_id": 8507514,
+            "media": {
+                "id": 129671,
+                "name": "gokurakugai sanbandori",
+                "rus_name": "Район Гокураку",
+                "eng_name": "Gokuraku District",
+                "model": "manga",
+                "slug": "seojide",
+                "slug_url": "129671--seojide",
+                "cover": {
+                    "filename": "52bfd9fb-a198-46d8-bdf3-71e5ffacb2ab",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/seojide/cover/52bfd9fb-a198-46d8-bdf3-71e5ffacb2ab_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/seojide/cover/52bfd9fb-a198-46d8-bdf3-71e5ffacb2ab.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/seojide/cover/52bfd9fb-a198-46d8-bdf3-71e5ffacb2ab.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2022 г."
+            },
+            "votes": {
+                "up": 4,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 240761,
+            "similar": "Схож по сюжету",
+            "user_id": 8501812,
+            "media": {
+                "id": 112317,
+                "name": "Tsurenai Hodo Aokute Azatoi Kurai ni Akai",
+                "rus_name": "Холодно-синий и коварно-красный",
+                "eng_name": "Tsurenai Hodo Aokute Azatoi Kurai ni Akai",
+                "model": "manga",
+                "slug": "tsurenai-hodo-aokute-azatoi-kurai-ni-akai",
+                "slug_url": "112317--tsurenai-hodo-aokute-azatoi-kurai-ni-akai",
+                "cover": {
+                    "filename": "3c1bef17-75cc-40c8-b463-2ef1d881b74c",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/tsurenai-hodo-aokute-azatoi-kurai-ni-akai/cover/3c1bef17-75cc-40c8-b463-2ef1d881b74c_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/tsurenai-hodo-aokute-azatoi-kurai-ni-akai/cover/3c1bef17-75cc-40c8-b463-2ef1d881b74c.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/tsurenai-hodo-aokute-azatoi-kurai-ni-akai/cover/3c1bef17-75cc-40c8-b463-2ef1d881b74c.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2021 г."
+            },
+            "votes": {
+                "up": 0,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 245144,
+            "similar": "Схож по сюжету",
+            "user_id": 10232979,
+            "media": {
+                "id": 21292,
+                "name": "Hyakunichigo Ni Shinu Wani",
+                "rus_name": "Этот крокодил умрёт через 100 дней",
+                "eng_name": "This crocodile will die in 100 days",
+                "model": "manga",
+                "slug": "hyakunichigo-ni-shinu-wani-yuuki-kikuchi",
+                "slug_url": "21292--hyakunichigo-ni-shinu-wani-yuuki-kikuchi",
+                "cover": {
+                    "filename": "2uA9izQ1UFmk",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/hyakunichigo-ni-shinu-wani-yuuki-kikuchi/cover/2uA9izQ1UFmk_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/hyakunichigo-ni-shinu-wani-yuuki-kikuchi/cover/2uA9izQ1UFmk_250x350.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/hyakunichigo-ni-shinu-wani-yuuki-kikuchi/cover/2uA9izQ1UFmk_250x350.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2020 г."
+            },
+            "votes": {
+                "up": 1,
+                "down": 1,
+                "user": null
+            }
+        },
+        {
+            "id": 247448,
+            "similar": "Схож по рисовке и сюжету",
+            "user_id": 911423,
+            "media": {
+                "id": 191363,
+                "name": "Incapacitated",
+                "rus_name": "Бездарный",
+                "eng_name": "The Non-Ability Fighter",
+                "model": "manga",
+                "slug": "incapacitated",
+                "slug_url": "191363--incapacitated",
+                "cover": {
+                    "filename": "qFP98nEDmpvX",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/incapacitated/cover/qFP98nEDmpvX_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/incapacitated/cover/qFP98nEDmpvX_250x350.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/incapacitated/cover/qFP98nEDmpvX_250x350.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 5,
+                    "label": "Манхва"
+                },
+                "is_licensed": true,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2024 г."
+            },
+            "votes": {
+                "up": 0,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 248966,
+            "similar": "Схож по рисовке",
+            "user_id": 4018639,
+            "media": {
+                "id": 1840,
+                "name": "Abara",
+                "rus_name": "Абара",
+                "eng_name": "Digimortal",
+                "model": "manga",
+                "slug": "abara",
+                "slug_url": "1840--abara",
+                "cover": {
+                    "filename": "49441691-8994-4609-922c-db314e79f2cc",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/abara/cover/49441691-8994-4609-922c-db314e79f2cc_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/abara/cover/49441691-8994-4609-922c-db314e79f2cc.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/abara/cover/49441691-8994-4609-922c-db314e79f2cc.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 2,
+                    "label": "Завершён"
+                },
+                "releaseDateString": "2006 г."
+            },
+            "votes": {
+                "up": 0,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 250602,
+            "similar": "Схож по рисовке и сюжету",
+            "user_id": 459602,
+            "media": {
+                "id": 144670,
+                "name": "Sensou Kyoushitsu",
+                "rus_name": "Зов горна",
+                "eng_name": "The Bugle Call",
+                "model": "manga",
+                "slug": "sensou-kyoushitsu",
+                "slug_url": "144670--sensou-kyoushitsu",
+                "cover": {
+                    "filename": "45c39eaf-05c9-4ded-af76-126abe240fd0",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/sensou-kyoushitsu/cover/45c39eaf-05c9-4ded-af76-126abe240fd0_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/sensou-kyoushitsu/cover/45c39eaf-05c9-4ded-af76-126abe240fd0.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/sensou-kyoushitsu/cover/45c39eaf-05c9-4ded-af76-126abe240fd0.jpg"
+                },
+                "ageRestriction": {
+                    "id": 3,
+                    "label": "16+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2022 г."
+            },
+            "votes": {
+                "up": 1,
+                "down": 0,
+                "user": null
+            }
+        },
+        {
+            "id": 258247,
+            "similar": "Схож по сюжету",
+            "user_id": 3216087,
+            "media": {
+                "id": 234171,
+                "name": "K-9: Keishichou Kouanbu Kouan Dai-9-Ka Inou Taisaku Gakari",
+                "rus_name": "К-9: Главное управление полиции Токио, 9-й отдел общественной безопасности по борьбе со сверхспособностями",
+                "eng_name": "K-9: Tokyo Metropolitan Police Department, Public Security Anti-Supernatural Unit 9",
+                "model": "manga",
+                "slug": "k-9-keishichou-kouanbu-kouan-dai-9-ka-inou-taisaku-gakari",
+                "slug_url": "234171--k-9-keishichou-kouanbu-kouan-dai-9-ka-inou-taisaku-gakari",
+                "cover": {
+                    "filename": "52528118-cef5-4242-b554-3dfc9c60d268",
+                    "thumbnail": "https://cover.imglib.info/uploads/cover/k-9-keishichou-kouanbu-kouan-dai-9-ka-inou-taisaku-gakari/cover/52528118-cef5-4242-b554-3dfc9c60d268_thumb.jpg",
+                    "default": "https://cover.imglib.info/uploads/cover/k-9-keishichou-kouanbu-kouan-dai-9-ka-inou-taisaku-gakari/cover/52528118-cef5-4242-b554-3dfc9c60d268.jpg",
+                    "md": "https://cover.imglib.info/uploads/cover/k-9-keishichou-kouanbu-kouan-dai-9-ka-inou-taisaku-gakari/cover/52528118-cef5-4242-b554-3dfc9c60d268.jpg"
+                },
+                "ageRestriction": {
+                    "id": 4,
+                    "label": "18+"
+                },
+                "site": 1,
+                "type": {
+                    "id": 1,
+                    "label": "Манга"
+                },
+                "is_licensed": false,
+                "content_marking": [
+                    {
+                        "id": 1,
+                        "label": "Содержит нецензурную брань",
+                        "formulation": "Содержит нецензурную брань"
+                    },
+                    {
+                        "id": 2,
+                        "label": "Содержит упоминание наркотиков",
+                        "formulation": "Содержит информацию о наркотических или психотропных веществах, употребление которых опасно для здоровья. Их незаконный оборот влечет уголовную ответственность"
+                    }
+                ],
+                "status": {
+                    "id": 1,
+                    "label": "Онгоинг"
+                },
+                "releaseDateString": "2025 г."
+            },
+            "votes": {
+                "up": 0,
+                "down": 0,
+                "user": null
+            }
+        }
+    ]
+}

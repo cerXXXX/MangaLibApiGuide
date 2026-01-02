@@ -1,0 +1,134 @@
+{
+    "data": [
+        {
+            "id": 7965,
+            "name": "Chainsaw Man",
+            "rus_name": "Человек-бензопила",
+            "eng_name": "Chainsaw Man",
+            "model": "manga",
+            "slug": "chainsaw-man",
+            "slug_url": "7965--chainsaw-man",
+            "cover": {
+                "filename": "fccd5195-73a5-4047-bed2-54040da29715",
+                "thumbnail": "https://cover.imglib.info/uploads/cover/chainsaw-man/cover/fccd5195-73a5-4047-bed2-54040da29715_thumb.jpg",
+                "default": "https://cover.imglib.info/uploads/cover/chainsaw-man/cover/fccd5195-73a5-4047-bed2-54040da29715.jpg",
+                "md": "https://cover.imglib.info/uploads/cover/chainsaw-man/cover/fccd5195-73a5-4047-bed2-54040da29715.jpg"
+            },
+            "ageRestriction": {
+                "id": 4,
+                "label": "18+"
+            },
+            "site": 1,
+            "type": {
+                "id": 1,
+                "label": "Манга"
+            },
+            "rating": {
+                "average": "9.44",
+                "averageFormated": "9.4",
+                "votes": 89180,
+                "votesFormated": "89.2 K",
+                "user": 0
+            },
+            "is_licensed": false,
+            "content_marking": [],
+            "status": {
+                "id": 2,
+                "label": "Завершён"
+            },
+            "releaseDateString": "2018 г."
+        },
+        {
+            "id": 55901,
+            "name": "Chainsaw Man 2",
+            "rus_name": "Человек-бензопила 2",
+            "eng_name": "Chainsaw Man 2",
+            "model": "manga",
+            "slug": "chainsaw-man-2",
+            "slug_url": "55901--chainsaw-man-2",
+            "cover": {
+                "filename": "b867ef57-5a54-4494-a2d1-adf57c56c5e9",
+                "thumbnail": "https://cover.imglib.info/uploads/cover/chainsaw-man-2/cover/b867ef57-5a54-4494-a2d1-adf57c56c5e9_thumb.jpg",
+                "default": "https://cover.imglib.info/uploads/cover/chainsaw-man-2/cover/b867ef57-5a54-4494-a2d1-adf57c56c5e9.jpg",
+                "md": "https://cover.imglib.info/uploads/cover/chainsaw-man-2/cover/b867ef57-5a54-4494-a2d1-adf57c56c5e9.jpg"
+            },
+            "ageRestriction": {
+                "id": 4,
+                "label": "18+"
+            },
+            "site": 1,
+            "type": {
+                "id": 1,
+                "label": "Манга"
+            },
+            "rating": {
+                "average": "9.13",
+                "averageFormated": "9.1",
+                "votes": 35882,
+                "votesFormated": "35.9 K",
+                "user": 0
+            },
+            "is_licensed": false,
+            "content_marking": [],
+            "status": {
+                "id": 1,
+                "label": "Онгоинг"
+            },
+            "releaseDateString": "2022 г."
+        },
+        {
+            "id": 54714,
+            "name": "Chainsaw Man - Digital Colored Comics",
+            "rus_name": "Человек-бензопила (Официальная цветная версия)",
+            "eng_name": "Chainsaw Man - Color",
+            "model": "manga",
+            "slug": "chaisawman-full-color",
+            "slug_url": "54714--chaisawman-full-color",
+            "cover": {
+                "filename": "50ae7f43-9006-4172-a36d-6a9e476cef86",
+                "thumbnail": "https://cover.imglib.info/uploads/cover/chaisawman-full-color/cover/50ae7f43-9006-4172-a36d-6a9e476cef86_thumb.jpg",
+                "default": "https://cover.imglib.info/uploads/cover/chaisawman-full-color/cover/50ae7f43-9006-4172-a36d-6a9e476cef86.jpg",
+                "md": "https://cover.imglib.info/uploads/cover/chaisawman-full-color/cover/50ae7f43-9006-4172-a36d-6a9e476cef86.jpg"
+            },
+            "ageRestriction": {
+                "id": 4,
+                "label": "18+"
+            },
+            "site": 1,
+            "type": {
+                "id": 1,
+                "label": "Манга"
+            },
+            "rating": {
+                "average": "9.58",
+                "averageFormated": "9.6",
+                "votes": 6891,
+                "votesFormated": "6.9 K",
+                "user": 0
+            },
+            "is_licensed": false,
+            "content_marking": [],
+            "status": {
+                "id": 4,
+                "label": "Приостановлен"
+            },
+            "releaseDateString": "2020 г."
+        }
+    ],
+    "links": {
+        "first": "http://api.cdnlibs.org/api/manga?page=1",
+        "last": null,
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "path": "http://api.cdnlibs.org/api/manga",
+        "per_page": 60,
+        "to": 3,
+        "page": 1,
+        "has_next_page": false,
+        "seed": "2ca71531dacc45c3ed1df4e98378ed0d"
+    }
+}
